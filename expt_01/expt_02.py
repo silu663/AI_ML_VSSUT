@@ -25,7 +25,7 @@ def bfs(graph, start_node):
             print(node, end=" ")
             visited.append(node)
 
-            if node == 'G':  # Early stop if goal is found
+            if node == 'G':  
                 print("\nGoal node 'G' reached!")
                 break
 
